@@ -1,44 +1,40 @@
 # Python Beginner Projects 🐍
 
-Welcome to my Python Beginner Projects repository!
+Welcome to my Python Beginner Projects repository! This repository contains Python projects I build while learning Python programming.
 
-I'm a B.Tech Computer Science and Engineering (Artificial Intelligence) student, learning Python through practical projects.
+## 1. Calculator
 
-📌 Project 01: Simple Calculator
+A simple Python calculator that performs basic arithmetic operations.
 
-A beginner-friendly calculator developed using Python.
-
- Features
+**Features:**
 - Addition
 - Subtraction
 - Multiplication
 - Division
-- Repeat calculations
+
+**File:** `calculator.py`
+
+## 2. Number Guessing Game 🎮
+
+A fun Python game where the computer generates a random number between 1 and 100, and the player tries to guess it.
+
+**Features:**
+- Random number generation
+- Higher or lower hints
+- Attempt counter
 - Invalid input handling
-- Division-by-zero handling
 
- 🛠️ Technologies Used
+**File:** `number_guessing_game.py`
+
+## Technologies Used
 - Python
-- Visual Studio Code
+- VS Code
+- GitHub
 
- ▶️ How to Run
-1. Install Python.
-2. Download or clone this repository.
-3. Open the project folder in VS Code.
-4. Run:
+## About Me
 
-python calculator.py
+I am a B.Tech Computer Science student interested in Python, Artificial Intelligence and Machine Learning.
 
- 📚 What I Learned
-- Variables and data types
-- User input and output
-- Conditional statements
-- Loops
-- Exception handling
-- Basic problem-solving
+These projects are part of my programming learning journey.
 
- 🎯 My Goal
 
-To improve my programming skills by building beginner-friendly projects and gradually progressing towards Artificial Intelligence and Machine Learning.
-
-**This is the beginning of my coding journey!** 🚀
